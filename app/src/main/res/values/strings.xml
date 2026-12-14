@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Customer Shop &amp; Wishlist</string>
+    <string name="title_search">Search Products</string>
+    <string name="title_wishlist">My Wishlist</string>
+    <string name="title_profile">My Profile</string>
+    <string name="title_login">Customer Login</string>
+    <string name="title_register">Customer Registration</string>
+</resources>
